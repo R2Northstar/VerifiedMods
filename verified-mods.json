@@ -381,6 +381,13 @@
                     "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/M2Crew-PugRebalance-1.2.3.zip",
                     "Checksum": "06dd28fe004d329fd2ed437ce1d5b6468c5878dc318055b1c0d1e7b059dc0d92",
                     "Platform": "thunderstore"
+                },
+                {
+                    "Version": "1.2.4",
+                    "CommitHash": "8f927dc4cca221d600d3e77d2ee5f6442faa9233",
+                    "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/M2Crew-PugRebalance-1.2.4.zip",
+                    "Checksum": "84ffb4e3a5c8d1bacd534b7167b66d17c33eb4aa59b32253f6db6364974972f3",
+                    "Platform": "thunderstore"
                 }
             ]
     },
