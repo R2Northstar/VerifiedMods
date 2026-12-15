@@ -480,6 +480,13 @@
                 "Checksum": "de91afed477129f2407f65d964af03feaa4424c91a3bdd1b65e81f186c1c3959",
                 "Platform": "thunderstore",
                 "CommitHash": "a9fadd0809ad80826957d7e4ec67e9b784df985a"
+            },
+            {
+                "Version": "1.0.2",
+                "CommitHash": "9a2ed1b80c2a4ec2f5da7a88f4bc8707a5c81f07",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Fracture-1.0.2.zip",
+                "Checksum": "2b1f37ec16b656ca399e6419c1d64d52575b5fca2d7fbc698d13102eeff02497",
+                "Platform": "thunderstore"
             }
         ]
     },
@@ -519,6 +526,13 @@
                 "Checksum": "92712a08b25d8496d488b204a0a510d177c4325e88c27185b6258ad5b998fa54",
                 "Platform": "thunderstore",
                 "CommitHash": "a9fadd0809ad80826957d7e4ec67e9b784df985a"
+            },
+            {
+                "Version": "1.0.2",
+                "CommitHash": "9a2ed1b80c2a4ec2f5da7a88f4bc8707a5c81f07",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Outpost207-1.0.2.zip",
+                "Checksum": "9fc5ae0a2a9d644b92c9a293aea1a862c58819ef0e38939ccc46c04b90e76dc0",
+                "Platform": "thunderstore"
             }
         ]
     },
