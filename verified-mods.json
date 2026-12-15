@@ -532,6 +532,13 @@
                 "Checksum": "a1b80814f99a2b7cde58f9ff53bfd5e5798bb509eb235a0dc939d92aa576025f",
                 "Platform": "thunderstore",
                 "CommitHash": "15487e55e44534c175ed43e978e23c5e43a1b9d5"
+            },
+            {
+                "Version": "1.0.2",
+                "CommitHash": "567320ef7733bf2ed9c46f17b858c0afd4ea7efb",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Overlook-1.0.2.zip",
+                "Checksum": "977798ee4e443460143a5a317e8a93e9ae8af45ceaba886e68dc7bf71c6df190",
+                "Platform": "thunderstore"
             }
         ]
     },
@@ -615,6 +622,13 @@
                 "CommitHash": "4398e0ab46a0e8688ec96e1e3c504b38212a4044",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Boneyard-1.0.4.zip",
                 "Checksum": "aa061e678e108cf09530ef5119dd2ef9c3f4b1a483a104110d75fce4b19f0a04",
+                "Platform": "thunderstore"
+            },
+            {
+                "Version": "1.0.5",
+                "CommitHash": "e6416c76947e6e4ee81f63e3eb6bed2b9995f808",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Boneyard-1.0.5.zip",
+                "Checksum": "5bef686e338acee042ee9f8aee75b9fcc5738385a11e1ed2ae201f1533b376e1",
                 "Platform": "thunderstore"
             }
         ]
