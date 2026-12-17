@@ -454,6 +454,13 @@
                 "Checksum": "ba9290d83a722c310997c9ae171416f2009a68fe82cfd06a27b079d0e19a1c75",
                 "Platform": "thunderstore",
                 "CommitHash": "15487e55e44534c175ed43e978e23c5e43a1b9d5"
+            },
+            {
+                "Version": "1.0.3",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Airbase-1.0.3.zip",
+                "Checksum": "e62b643f0ada4cd53751fa9176fe0bb9acabb482e4a50159869e13954a37ba71",
+                "Platform": "thunderstore",
+                "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125"
             }
         ]
     },
@@ -467,6 +474,13 @@
                 "Checksum": "f05d7d5887fe96de8c9e6ddef082853147ee174bef0acbae0fe9cf6f28e33285",
                 "Platform": "thunderstore",
                 "CommitHash": "a9fadd0809ad80826957d7e4ec67e9b784df985a"
+            },
+            {
+                "Version": "1.0.3",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Export-1.0.3.zip",
+                "Checksum": "9271fa4eb49d0945c47cb74250cb38423f5cf4dd0be0f09530f0d89d4da3f03e",
+                "Platform": "thunderstore",
+                "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125"
             }
         ]
     },
@@ -486,6 +500,13 @@
                 "CommitHash": "9a2ed1b80c2a4ec2f5da7a88f4bc8707a5c81f07",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Fracture-1.0.2.zip",
                 "Checksum": "2b1f37ec16b656ca399e6419c1d64d52575b5fca2d7fbc698d13102eeff02497",
+                "Platform": "thunderstore"
+            },
+            {
+                "Version": "1.0.3",
+                "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Fracture-1.0.3.zip",
+                "Checksum": "9312de1eea4ee0024d2bc5cf4e3aa11d5d658721cf3f0c67573451c9d819a461",
                 "Platform": "thunderstore"
             }
         ]
@@ -513,6 +534,13 @@
                 "Checksum": "a099b7ea858be2c260b43716253897a7d5bb5d98f467058f24a1e3de3b3b3229",
                 "Platform": "thunderstore",
                 "CommitHash": "15487e55e44534c175ed43e978e23c5e43a1b9d5"
+            },
+            {
+                "Version": "1.0.3",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Nexus-1.0.3.zip",
+                "Checksum": "7812bc1681342a1f1fd97828aac53623c55a377615328e73efaf35fc9089cb0d",
+                "Platform": "thunderstore",
+                "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125"
             }
         ]
     },
@@ -532,6 +560,13 @@
                 "CommitHash": "9a2ed1b80c2a4ec2f5da7a88f4bc8707a5c81f07",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Outpost207-1.0.2.zip",
                 "Checksum": "9fc5ae0a2a9d644b92c9a293aea1a862c58819ef0e38939ccc46c04b90e76dc0",
+                "Platform": "thunderstore"
+            },
+            {
+                "Version": "1.0.3",
+                "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Outpost207-1.0.3.zip",
+                "Checksum": "1cc963903679644387dffde2036b50ac225a636e7114bd9752119027a6fb8631",
                 "Platform": "thunderstore"
             }
         ]
@@ -553,6 +588,13 @@
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Overlook-1.0.2.zip",
                 "Checksum": "977798ee4e443460143a5a317e8a93e9ae8af45ceaba886e68dc7bf71c6df190",
                 "Platform": "thunderstore"
+            },
+            {
+                "Version": "1.0.3",
+                "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Overlook-1.0.3.zip",
+                "Checksum": "8f20e92509f101d3c1afe2fdcf6ffaa93b0568199eee6cb2b783c0f8991f6544",
+                "Platform": "thunderstore"
             }
         ]
     },
@@ -566,6 +608,13 @@
                 "Checksum": "a1f3470d306396c66a409fce052589aeefd5c3d903c103fa59dc5bcb923e7501",
                 "Platform": "thunderstore",
                 "CommitHash": "15487e55e44534c175ed43e978e23c5e43a1b9d5"
+            },
+            {
+                "Version": "1.0.3",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Runoff-1.0.3.zip",
+                "Checksum": "3d30e342d9559563a981568f0431be51d18744acb1f77d4ac93d2d757dbacec9",
+                "Platform": "thunderstore",
+                "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125"
             }
         ]
     },
@@ -579,6 +628,13 @@
                 "Checksum": "bd7e64901ff644bc17f43cf08592afb7f5f9ebcde18480f92f6d6cda020b7e0e",
                 "Platform": "thunderstore",
                 "CommitHash": "a9fadd0809ad80826957d7e4ec67e9b784df985a"
+            },
+            {
+                "Version": "1.0.3",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Sandtrap-1.0.3.zip",
+                "Checksum": "d08c2eb7c3aff976525dcaaf7b192e061328ebea2b2762b1ba64f55e66d6befc",
+                "Platform": "thunderstore",
+                "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125"
             }
         ]
     },
@@ -592,6 +648,13 @@
                 "Checksum": "9fadde858af6b40a2438c142e91d605b56d20f233d8294f96a572e362c012e18",
                 "Platform": "thunderstore",
                 "CommitHash": "a9fadd0809ad80826957d7e4ec67e9b784df985a"
+            },
+            {
+                "Version": "1.0.3",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Swampland-1.0.3.zip",
+                "Checksum": "7de3bf845c632676ae36b955389675a58662f4820bbdd52675d4eb2e9cf87fdc",
+                "Platform": "thunderstore",
+                "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125"
             }
         ]
     },
@@ -624,6 +687,13 @@
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Backwater-1.0.3.zip",
                 "Checksum": "d541b90027fbba686ce9090d1ad4f6e3aba646acbb02747e1a5af0d03687568c",
                 "Platform": "thunderstore"
+            },
+            {
+                "Version": "1.0.7",
+                "CommitHash": "addd7f1feac4f9b75f0ab771c2b09e0cd6701d8e",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Backwater-1.0.7.zip",
+                "Checksum": "8ae1549c0637401c7388bcd003653bf58b389ac86dce5f8f930465a4d9935349",
+                "Platform": "thunderstore"
             }
         ]
     },
@@ -644,6 +714,13 @@
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Boneyard-1.0.5.zip",
                 "Checksum": "5bef686e338acee042ee9f8aee75b9fcc5738385a11e1ed2ae201f1533b376e1",
                 "Platform": "thunderstore"
+            },
+            {
+                "Version": "1.0.7",
+                "CommitHash": "addd7f1feac4f9b75f0ab771c2b09e0cd6701d8e",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Boneyard-1.0.7.zip",
+                "Checksum": "d0d65fe52b50db03bc0234687c2fab5e9a9cb351d26e0f5749e3e62fa56c20c3",
+                "Platform": "thunderstore"
             }
         ]
     },
@@ -656,6 +733,13 @@
                 "CommitHash": "5011ba66b3547a94e1789ed5fb572abad896c89d",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Corporate-1.0.3.zip",
                 "Checksum": "b262795a2ce186690068fc80b59c63586a9613a6173f54e9104b0fa410f3f2b1",
+                "Platform": "thunderstore"
+            },
+            {
+                "Version": "1.0.7",
+                "CommitHash": "addd7f1feac4f9b75f0ab771c2b09e0cd6701d8e",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Corporate-1.0.7.zip",
+                "Checksum": "ef0ce4966cb580d52d1c0b68044f5c9473f9f3b976be8e01ae1d54e065af1c8d",
                 "Platform": "thunderstore"
             }
         ]
@@ -670,6 +754,13 @@
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Demeter-1.0.4.zip",
                 "Checksum": "1db0d65c8a32e9d96fb925306a536104c80f7be085fc884b1b57bb316a4e7379",
                 "Platform": "thunderstore"
+            },
+            {
+                "Version": "1.0.6",
+                "CommitHash": "9faeee871a9c00192f0a116f927bf6f6376e15d1",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Demeter-1.0.6.zip",
+                "Checksum": "6cfd67790105e17d04feca8b923ceeedcf60a7bbcace71a49c707085c245cbb1",
+                "Platform": "thunderstore"
             }
         ]
     },
@@ -682,6 +773,13 @@
                 "CommitHash": "534188477ec4eb8df34ddbb75e7d0619ee20853b",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Dig_Site-1.0.4.zip",
                 "Checksum": "b0e58cb5ca2f5d9092e523d2f4bf67571d3b0737dfadbe0df84bb4a3e8150077",
+                "Platform": "thunderstore"
+            },
+            {
+                "Version": "1.0.6",
+                "CommitHash": "85f6911c515ff3fb3022049dc71bb89f9370a3d1",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Dig_Site-1.0.6.zip",
+                "Checksum": "8b1a066e39bc87098c127b771497085245012e59280429a700bd0b4a2b613943",
                 "Platform": "thunderstore"
             }
         ]
@@ -696,6 +794,13 @@
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Haven-1.0.2.zip",
                 "Checksum": "5755cafd14d14fc678c68abd0d69d91ff754f312bdd3adb8991ac941b567de87",
                 "Platform": "thunderstore"
+            },
+            {
+                "Version": "1.0.5",
+                "CommitHash": "85f6911c515ff3fb3022049dc71bb89f9370a3d1",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Haven-1.0.5.zip",
+                "Checksum": "0bd2d5e39e0adc294f152b84ef887c75b89769233700a8d38527626bf1dcac94",
+                "Platform": "thunderstore"
             }
         ]
     },
@@ -708,6 +813,13 @@
                 "CommitHash": "5011ba66b3547a94e1789ed5fb572abad896c89d",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Smugglers_Cove-1.0.3.zip",
                 "Checksum": "b781abce4b4f80ec43530cd6ac83dbe8bc98b28fae4fc056b3aa222faa7eb12d",
+                "Platform": "thunderstore"
+            },
+            {
+                "Version": "1.0.7",
+                "CommitHash": "addd7f1feac4f9b75f0ab771c2b09e0cd6701d8e",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Smugglers_Cove-1.0.7.zip",
+                "Checksum": "599cf5a4606b08ec37776e6c7782da4b06e509cdcb7e0fb1a56a859e34f345ae",
                 "Platform": "thunderstore"
             }
         ]
@@ -722,6 +834,13 @@
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_TrainingGround-1.0.4.zip",
                 "Checksum": "ff6c5fa920355637e749ac4e0110e2b8b8b6afb24d862a39aa7eedab123ac09e",
                 "Platform": "thunderstore"
+            },
+            {
+                "Version": "1.0.5",
+                "CommitHash": "85f6911c515ff3fb3022049dc71bb89f9370a3d1",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_TrainingGround-1.0.5.zip",
+                "Checksum": "07786e77733f7806213ada80ffa6d62d69b19b6370f810b9decf435bcf41d3b2",
+                "Platform": "thunderstore"
             }
         ]
     },
@@ -734,6 +853,13 @@
                 "CommitHash": "5011ba66b3547a94e1789ed5fb572abad896c89d",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Zone_18-1.0.3.zip",
                 "Checksum": "541545e17fcac31d455e12a5081cc446749c1d6793271a43025364d38449808e",
+                "Platform": "thunderstore"
+            },
+            {
+                "Version": "1.0.7",
+                "CommitHash": "addd7f1feac4f9b75f0ab771c2b09e0cd6701d8e",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Zone_18-1.0.7.zip",
+                "Checksum": "959e663c8db66186612ba625501719a17c755c6809a38df1e6ef9d315e39d4cf",
                 "Platform": "thunderstore"
             }
         ]
