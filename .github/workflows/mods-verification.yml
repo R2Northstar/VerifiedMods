@@ -16,5 +16,7 @@ jobs:
         with:
           path: "tools/requirements.txt"
       - name: Run mod checks
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           python tools/verify_versions.py
