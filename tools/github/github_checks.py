@@ -1,6 +1,5 @@
 import json
-import os
-from urllib.request import Request, urlopen
+from urllib.request import urlopen
 
 
 def retrieve_tag_info(tag_name, repository_url):
@@ -25,11 +24,7 @@ def retrieve_tag_info(tag_name, repository_url):
     i = 1
     while True:
         url = f'{api_link}?page={i}'
-        request = Request(url)
-        token = os.environ.get('GITHUB_TOKEN')
-        if token:
-            request.add_header('Authorization', f'Bearer {token}')
-        response = urlopen(request)
+        response = urlopen(url)
         tags_data = json.loads(response.read())
 
         # If page is empty, it means the tag couldn't be found
