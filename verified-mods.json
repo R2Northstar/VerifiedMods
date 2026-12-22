@@ -246,6 +246,13 @@
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/skrubslayer69-mp_bounce_city-0.0.1.zip",
                 "Checksum": "3307b63546e3cc469123f46e341c6f3916f810d8f43abbf083b1daa4f461dbe0",
                 "Platform": "thunderstore"
+            },
+            {
+                "Version": "0.0.2",
+                "CommitHash": "6f188903571392440ac1feef799c8bf9a42e4316",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/skrubslayer69-mp_bounce_city-0.0.2.zip",
+                "Checksum": "652ad1b1931a8a9592457260348f681858ef72571a16109c40780ce316427f93",
+                "Platform": "thunderstore"
             }
         ]
     },
