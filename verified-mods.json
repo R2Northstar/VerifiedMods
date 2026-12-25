@@ -496,20 +496,6 @@
                 "CommitHash": "a9fadd0809ad80826957d7e4ec67e9b784df985a"
             },
             {
-                "Version": "1.0.2",
-                "CommitHash": "9a2ed1b80c2a4ec2f5da7a88f4bc8707a5c81f07",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Fracture-1.0.2.zip",
-                "Checksum": "2b1f37ec16b656ca399e6419c1d64d52575b5fca2d7fbc698d13102eeff02497",
-                "Platform": "thunderstore"
-            },
-            {
-                "Version": "1.0.3",
-                "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Fracture-1.0.3.zip",
-                "Checksum": "9312de1eea4ee0024d2bc5cf4e3aa11d5d658721cf3f0c67573451c9d819a461",
-                "Platform": "thunderstore"
-            },
-            {
                 "Version": "1.0.4",
                 "CommitHash": "b5072ebff0afb18be88329d32252b1a370e3b78c",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Fracture-1.0.4.zip",
@@ -543,13 +529,6 @@
                 "CommitHash": "15487e55e44534c175ed43e978e23c5e43a1b9d5"
             },
             {
-                "Version": "1.0.3",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Nexus-1.0.3.zip",
-                "Checksum": "7812bc1681342a1f1fd97828aac53623c55a377615328e73efaf35fc9089cb0d",
-                "Platform": "thunderstore",
-                "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125"
-            },
-            {
                 "Version": "1.0.6",
                 "CommitHash": "7f47da869a6d51cfe1d88f0f7e5d32d094e310b8",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Nexus-1.0.6.zip",
@@ -568,20 +547,6 @@
                 "Checksum": "92712a08b25d8496d488b204a0a510d177c4325e88c27185b6258ad5b998fa54",
                 "Platform": "thunderstore",
                 "CommitHash": "a9fadd0809ad80826957d7e4ec67e9b784df985a"
-            },
-            {
-                "Version": "1.0.2",
-                "CommitHash": "9a2ed1b80c2a4ec2f5da7a88f4bc8707a5c81f07",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Outpost207-1.0.2.zip",
-                "Checksum": "9fc5ae0a2a9d644b92c9a293aea1a862c58819ef0e38939ccc46c04b90e76dc0",
-                "Platform": "thunderstore"
-            },
-            {
-                "Version": "1.0.3",
-                "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Outpost207-1.0.3.zip",
-                "Checksum": "1cc963903679644387dffde2036b50ac225a636e7114bd9752119027a6fb8631",
-                "Platform": "thunderstore"
             },
             {
                 "Version": "1.0.6",
@@ -604,13 +569,6 @@
                 "CommitHash": "15487e55e44534c175ed43e978e23c5e43a1b9d5"
             },
             {
-                "Version": "1.0.2",
-                "CommitHash": "9a2ed1b80c2a4ec2f5da7a88f4bc8707a5c81f07",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Overlook-1.0.2.zip",
-                "Checksum": "977798ee4e443460143a5a317e8a93e9ae8af45ceaba886e68dc7bf71c6df190",
-                "Platform": "thunderstore"
-            },
-            {
                 "Version": "1.0.3",
                 "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Overlook-1.0.3.zip",
@@ -631,13 +589,6 @@
                 "CommitHash": "15487e55e44534c175ed43e978e23c5e43a1b9d5"
             },
             {
-                "Version": "1.0.3",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Runoff-1.0.3.zip",
-                "Checksum": "3d30e342d9559563a981568f0431be51d18744acb1f77d4ac93d2d757dbacec9",
-                "Platform": "thunderstore",
-                "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125"
-            },
-            {
                 "Version": "1.0.4",
                 "CommitHash": "b5072ebff0afb18be88329d32252b1a370e3b78c",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Runoff-1.0.4.zip",
@@ -656,20 +607,6 @@
                 "Checksum": "bd7e64901ff644bc17f43cf08592afb7f5f9ebcde18480f92f6d6cda020b7e0e",
                 "Platform": "thunderstore",
                 "CommitHash": "a9fadd0809ad80826957d7e4ec67e9b784df985a"
-            },
-            {
-                "Version": "1.0.3",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Sandtrap-1.0.3.zip",
-                "Checksum": "d08c2eb7c3aff976525dcaaf7b192e061328ebea2b2762b1ba64f55e66d6befc",
-                "Platform": "thunderstore",
-                "CommitHash": "3886add2cbbc184a6e22af3cf7c856822066b125"
-            },
-            {
-                "Version": "1.0.6",
-                "CommitHash": "7f47da869a6d51cfe1d88f0f7e5d32d094e310b8",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Sandtrap-1.0.6.zip",
-                "Checksum": "3c4b37a75d66283db12303ffbd8fe4cddd8809f52cbbd5575cfb066e3dffe10d",
-                "Platform": "thunderstore"
             },
             {
                 "Version": "1.0.7",
@@ -724,20 +661,6 @@
         "Repository": "https://github.com/Strykus/TF1-maps-part-2",
         "Versions": [
             {
-                "Version": "1.0.3",
-                "CommitHash": "5011ba66b3547a94e1789ed5fb572abad896c89d",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Backwater-1.0.3.zip",
-                "Checksum": "d541b90027fbba686ce9090d1ad4f6e3aba646acbb02747e1a5af0d03687568c",
-                "Platform": "thunderstore"
-            },
-            {
-                "Version": "1.0.7",
-                "CommitHash": "addd7f1feac4f9b75f0ab771c2b09e0cd6701d8e",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Backwater-1.0.7.zip",
-                "Checksum": "8ae1549c0637401c7388bcd003653bf58b389ac86dce5f8f930465a4d9935349",
-                "Platform": "thunderstore"
-            },
-            {
                 "Version": "1.0.9",
                 "CommitHash": "fd84b020f39c65fe71c9f3fe8aea3c655758d28e",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Backwater-1.0.9.zip",
@@ -750,34 +673,6 @@
         "DependencyPrefix": "Avalar-TF1_Boneyard",
         "Repository": "https://github.com/Strykus/TF1-maps-part-2",
         "Versions": [
-            {
-                "Version": "1.0.4",
-                "CommitHash": "4398e0ab46a0e8688ec96e1e3c504b38212a4044",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Boneyard-1.0.4.zip",
-                "Checksum": "aa061e678e108cf09530ef5119dd2ef9c3f4b1a483a104110d75fce4b19f0a04",
-                "Platform": "thunderstore"
-            },
-            {
-                "Version": "1.0.5",
-                "CommitHash": "e6416c76947e6e4ee81f63e3eb6bed2b9995f808",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Boneyard-1.0.5.zip",
-                "Checksum": "5bef686e338acee042ee9f8aee75b9fcc5738385a11e1ed2ae201f1533b376e1",
-                "Platform": "thunderstore"
-            },
-            {
-                "Version": "1.0.7",
-                "CommitHash": "addd7f1feac4f9b75f0ab771c2b09e0cd6701d8e",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Boneyard-1.0.7.zip",
-                "Checksum": "d0d65fe52b50db03bc0234687c2fab5e9a9cb351d26e0f5749e3e62fa56c20c3",
-                "Platform": "thunderstore"
-            },
-            {
-                "Version": "1.0.9",
-                "CommitHash": "fd84b020f39c65fe71c9f3fe8aea3c655758d28e",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Boneyard-1.0.9.zip",
-                "Checksum": "e4a435f8f7df05a6fef339826ee12f502fd63b9091176ceaa737f929dda5407f",
-                "Platform": "thunderstore"
-            },
             {
                 "Version": "1.1.0",
                 "CommitHash": "12902e72840c79b82e1f72f9f4e9443822507a39",
@@ -792,20 +687,6 @@
         "Repository": "https://github.com/Strykus/TF1-maps-part-2",
         "Versions": [
             {
-                "Version": "1.0.3",
-                "CommitHash": "5011ba66b3547a94e1789ed5fb572abad896c89d",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Corporate-1.0.3.zip",
-                "Checksum": "b262795a2ce186690068fc80b59c63586a9613a6173f54e9104b0fa410f3f2b1",
-                "Platform": "thunderstore"
-            },
-            {
-                "Version": "1.0.7",
-                "CommitHash": "addd7f1feac4f9b75f0ab771c2b09e0cd6701d8e",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Corporate-1.0.7.zip",
-                "Checksum": "ef0ce4966cb580d52d1c0b68044f5c9473f9f3b976be8e01ae1d54e065af1c8d",
-                "Platform": "thunderstore"
-            },
-            {
                 "Version": "1.0.8",
                 "CommitHash": "12902e72840c79b82e1f72f9f4e9443822507a39",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Corporate-1.0.8.zip",
@@ -818,20 +699,6 @@
         "DependencyPrefix": "Avalar-TF1_Demeter",
         "Repository": "https://github.com/Strykus/TF1-Demeter",
         "Versions": [
-            {
-                "Version": "1.0.4",
-                "CommitHash": "22412b7bdeb40a70527191e2903a80c8988c226a",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Demeter-1.0.4.zip",
-                "Checksum": "1db0d65c8a32e9d96fb925306a536104c80f7be085fc884b1b57bb316a4e7379",
-                "Platform": "thunderstore"
-            },
-            {
-                "Version": "1.0.6",
-                "CommitHash": "9faeee871a9c00192f0a116f927bf6f6376e15d1",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Demeter-1.0.6.zip",
-                "Checksum": "6cfd67790105e17d04feca8b923ceeedcf60a7bbcace71a49c707085c245cbb1",
-                "Platform": "thunderstore"
-            },
             {
                 "Version": "1.0.8",
                 "CommitHash": "616bdb47c93088f9306b2fdec6b24ad2a4f2653d",
@@ -846,20 +713,6 @@
         "Repository": "https://github.com/Strykus/TF1-Map-Isolation",
         "Versions": [
             {
-                "Version": "1.0.4",
-                "CommitHash": "534188477ec4eb8df34ddbb75e7d0619ee20853b",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Dig_Site-1.0.4.zip",
-                "Checksum": "b0e58cb5ca2f5d9092e523d2f4bf67571d3b0737dfadbe0df84bb4a3e8150077",
-                "Platform": "thunderstore"
-            },
-            {
-                "Version": "1.0.8",
-                "CommitHash": "c5f721577697e6482804d59d683ce0b9d3b39c91",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Dig_Site-1.0.8.zip",
-                "Checksum": "bf4fc3f134156ec3213d50de1636aad1563880d5635bf2f8fe3d2638d3c78b8c",
-                "Platform": "thunderstore"
-            },
-            {
                 "Version": "1.0.9",
                 "CommitHash": "aedc4acd0d23e051ddc9d3104b707650fdb453e5",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Dig_Site-1.0.9.zip",
@@ -872,27 +725,6 @@
         "DependencyPrefix": "Avalar-TF1_Haven",
         "Repository": "https://github.com/Strykus/TF1-Map-Isolation",
         "Versions": [
-            {
-                "Version": "1.0.2",
-                "CommitHash": "534188477ec4eb8df34ddbb75e7d0619ee20853b",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Haven-1.0.2.zip",
-                "Checksum": "5755cafd14d14fc678c68abd0d69d91ff754f312bdd3adb8991ac941b567de87",
-                "Platform": "thunderstore"
-            },
-            {
-                "Version": "1.0.5",
-                "CommitHash": "85f6911c515ff3fb3022049dc71bb89f9370a3d1",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Haven-1.0.5.zip",
-                "Checksum": "0bd2d5e39e0adc294f152b84ef887c75b89769233700a8d38527626bf1dcac94",
-                "Platform": "thunderstore"
-            },
-            {
-                "Version": "1.0.8",
-                "CommitHash": "c5f721577697e6482804d59d683ce0b9d3b39c91",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Haven-1.0.8.zip",
-                "Checksum": "fd7ef7b04d30bc752536b9f7dd09c640023e6639c161fcde9d4bc22659158ae7",
-                "Platform": "thunderstore"
-            },
             {
                 "Version": "1.0.9",
                 "CommitHash": "aedc4acd0d23e051ddc9d3104b707650fdb453e5",
@@ -907,27 +739,6 @@
         "Repository": "https://github.com/Strykus/TF1-maps-part-2",
         "Versions": [
             {
-                "Version": "1.0.3",
-                "CommitHash": "5011ba66b3547a94e1789ed5fb572abad896c89d",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Smugglers_Cove-1.0.3.zip",
-                "Checksum": "b781abce4b4f80ec43530cd6ac83dbe8bc98b28fae4fc056b3aa222faa7eb12d",
-                "Platform": "thunderstore"
-            },
-            {
-                "Version": "1.0.7",
-                "CommitHash": "addd7f1feac4f9b75f0ab771c2b09e0cd6701d8e",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Smugglers_Cove-1.0.7.zip",
-                "Checksum": "599cf5a4606b08ec37776e6c7782da4b06e509cdcb7e0fb1a56a859e34f345ae",
-                "Platform": "thunderstore"
-            },
-            {
-                "Version": "1.0.9",
-                "CommitHash": "fd84b020f39c65fe71c9f3fe8aea3c655758d28e",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Smugglers_Cove-1.0.9.zip",
-                "Checksum": "8126865c39d840b9e552518af22e8c8a1ec6683aff8645da2afdb0be36a210fe",
-                "Platform": "thunderstore"
-            },
-            {
                 "Version": "1.0.10",
                 "CommitHash": "12902e72840c79b82e1f72f9f4e9443822507a39",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Smugglers_Cove-1.0.10.zip",
@@ -941,20 +752,6 @@
         "Repository": "https://github.com/Strykus/TF1-Map-Isolation",
         "Versions": [
             {
-                "Version": "1.0.4",
-                "CommitHash": "534188477ec4eb8df34ddbb75e7d0619ee20853b",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_TrainingGround-1.0.4.zip",
-                "Checksum": "ff6c5fa920355637e749ac4e0110e2b8b8b6afb24d862a39aa7eedab123ac09e",
-                "Platform": "thunderstore"
-            },
-            {
-                "Version": "1.0.5",
-                "CommitHash": "85f6911c515ff3fb3022049dc71bb89f9370a3d1",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_TrainingGround-1.0.5.zip",
-                "Checksum": "07786e77733f7806213ada80ffa6d62d69b19b6370f810b9decf435bcf41d3b2",
-                "Platform": "thunderstore"
-            },
-            {
                 "Version": "1.0.8",
                 "CommitHash": "c5f721577697e6482804d59d683ce0b9d3b39c91",
                 "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_TrainingGround-1.0.8.zip",
@@ -967,13 +764,6 @@
         "DependencyPrefix": "Avalar-TF1_Zone_18",
         "Repository": "https://github.com/Strykus/TF1-maps-part-2",
         "Versions": [
-            {
-                "Version": "1.0.3",
-                "CommitHash": "5011ba66b3547a94e1789ed5fb572abad896c89d",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Zone_18-1.0.3.zip",
-                "Checksum": "541545e17fcac31d455e12a5081cc446749c1d6793271a43025364d38449808e",
-                "Platform": "thunderstore"
-            },
             {
                 "Version": "1.0.7",
                 "CommitHash": "addd7f1feac4f9b75f0ab771c2b09e0cd6701d8e",
