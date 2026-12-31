@@ -707,10 +707,10 @@
         "Repository": "https://github.com/Strykus/TF1-Demeter",
         "Versions": [
             {
-                "Version": "1.0.8",
-                "CommitHash": "616bdb47c93088f9306b2fdec6b24ad2a4f2653d",
-                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Demeter-1.0.8.zip",
-                "Checksum": "9a3c8a721bbf6b1a6d1ac444c3fe6426217a49bc11102c134785549efb684841",
+                "Version": "1.0.9",
+                "CommitHash": "e4caa6a038e29bed1319f73608a9d0938e8f0431",
+                "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Demeter-1.0.9.zip",
+                "Checksum": "b72b6bb9a7535ee68900b0a5f2bb1e87c1182099d1f042eab404a59577226f76",
                 "Platform": "thunderstore"
             }
         ]
